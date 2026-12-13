@@ -1,0 +1,8 @@
+{
+  "name": "SWEET SHOP — Mithai & Namkeen · Est. 1965",
+  "description": "An interactive 3D scroll-driven heritage Indian sweet shop experience for SWEET SHOP (Est. 1965), featuring procedural 3D mithai displays, live kadhai jalebi making, interactive thaila billing, and store directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
